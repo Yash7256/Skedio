@@ -70,7 +70,7 @@ export const siteConfig = {
     // Verified studio profiles. `/company/skedio` and `skedio.studio` belong to
     // unrelated businesses; there is no studio Behance profile to link.
     linkedin: "https://www.linkedin.com/company/skediocreativestudio",
-    instagram: "https://www.instagram.com/the.skedio/",
+    instagram: "https://www.instagram.com/skediodesign.in/",
   },
   themeColor: "#8537F4",
   address: {
