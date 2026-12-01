@@ -45,11 +45,11 @@ const founder = {
 
 const team: TeamMember[] = [
   {
-    name: "Rishabh Khatri",
+    name: "Pranav Singh",
     role: "Manager",
     bio: "Keeps projects, people, and timelines aligned while making sure ideas move smoothly from planning to execution.",
     expertise: ["Project Management", "Client Relations", "Operations"],
-    img: "/rishabh.png",
+    img: "/pranav.jpeg",
   },
   {
     name: "Aman Raj",
