@@ -1306,6 +1306,410 @@ export const caseStudies: CaseStudyDocument[] = [
       },
     ],
   },
+  {
+    slug: "social-chums-brand-identity",
+    assets: "/SocialChums",
+    brand: "SOCIAL CHUMS",
+    chapters: [
+      { id: "overview", num: "01", label: "Overview" },
+      { id: "direction", num: "02", label: "Direction" },
+      { id: "logo", num: "03", label: "Logo" },
+      { id: "usage", num: "04", label: "Usage" },
+      { id: "colour", num: "05", label: "Colour" },
+      { id: "typography", num: "06", label: "Typography" },
+      { id: "applications", num: "07", label: "Applications" },
+      { id: "system", num: "08", label: "System" },
+      { id: "outcome", num: "09", label: "Outcome" },
+      { id: "credits", num: "10", label: "Credits" },
+    ],
+    sections: [
+      {
+        type: "cover",
+        wordmark: [{ text: "SOCIAL" }, { text: "CHUMS", accent: true }],
+        facts: [
+          { label: "Category", value: "Branding · Visual Identity · Brand Guidelines" },
+          { label: "Client", value: "Social Chums" },
+          { label: "Studio", value: "Skédio Creative Studio" },
+          { label: "Deliverables", value: "Logo System, Colour, Typography, Guidelines" },
+        ],
+        subtitle: ["Where Brands", "Meet People."],
+        coverImage: {
+          name: "signage-mockup",
+          alt: "Social Chums brand identity — building signage in Miriam Blue",
+          width: 1600,
+          height: 900,
+        },
+      },
+      {
+        type: "editorial",
+        id: "overview",
+        num: "01",
+        kicker: "01 — PROJECT OVERVIEW",
+        headline: "A Bold, Playful Identity For\nA **Social-First Agency.**",
+        lede: [
+          "Social Chums is a social media and digital marketing agency helping brands communicate, connect, and grow in an ever-changing digital world.",
+          "The agency works across strategy, content, creative communication, and social media management. Its brand idea is simple: **where brands meet people**.",
+          "Skédio developed a visual identity to express that idea through a confident, playful, and recognisable brand language. The identity brings together a distinctive wordmark, an energetic colour palette, expressive typography, and flexible applications for digital and physical touchpoints.",
+        ],
+        tags: [
+          "Social media",
+          "Digital marketing",
+          "Strategy",
+          "Content",
+          "Creative communication",
+        ],
+        footnote:
+          "The brand idea is simple: where brands meet people. The identity turns that idea into a confident, playful, and recognisable visual language.",
+        visual: {
+          name: "documentation-mockup",
+          alt: "Social Chums brand guidelines documentation mockup",
+          width: 1600,
+          height: 900,
+        },
+      },
+      {
+        type: "editorial",
+        id: "direction",
+        num: "02",
+        kicker: "02 — THE CREATIVE DIRECTION",
+        theme: "dark",
+        headline: "Social, Creative, And\n**Approachable.**",
+        lede: [
+          "The identity was designed to feel social, creative, and approachable while maintaining clarity and consistency.",
+          "The visual language is built around three characteristics.",
+        ],
+        points: [
+          {
+            label: "Confident",
+            items: ["A strong wordmark and saturated blue create immediate brand recognition."],
+          },
+          {
+            label: "Playful",
+            items: [
+              "Bright yellow, a small floral detail, and expressive graphic elements bring personality to the identity.",
+            ],
+          },
+          {
+            label: "Connected",
+            items: [
+              "The overall system supports a brand centred on communication and meaningful connections.",
+            ],
+          },
+        ],
+        footnote:
+          "The result is an identity that balances a bold visual presence with practical use across platforms and applications.",
+        visual: {
+          name: "badge-logomark",
+          ext: "png",
+          alt: "Social Chums round badge logomark",
+          width: 1600,
+          height: 1600,
+        },
+      },
+      {
+        type: "editorial",
+        id: "logo",
+        num: "03",
+        kicker: "03 — LOGO DESIGN",
+        headline: "A Distinctive Wordmark\nWith A **Floral Detail.**",
+        lede: [
+          "The Social Chums wordmark is the central element of the identity. Its bold, compact letterforms create a distinctive silhouette, while the small flower detail adds a recognisable point of personality.",
+          "The logo system includes three approved variations.",
+        ],
+        points: [
+          {
+            label: "Primary Logo",
+            items: [
+              "White wordmark with a yellow floral detail, designed for the brand's blue background.",
+            ],
+          },
+          {
+            label: "Secondary Logo",
+            items: ["Blue wordmark with a yellow floral detail, for use on light backgrounds."],
+          },
+          {
+            label: "Round Logo",
+            items: [
+              "A circular logo variation for compact brand placements and suitable applications.",
+            ],
+          },
+        ],
+        visual: {
+          name: "primary-logo",
+          ext: "png",
+          alt: "Social Chums primary logo — white wordmark with a yellow floral detail",
+          width: 1600,
+          height: 1600,
+        },
+        visuals: [
+          {
+            name: "secondary-logo",
+            ext: "png",
+            alt: "Social Chums secondary logo — blue wordmark for light backgrounds",
+            width: 1600,
+            height: 1600,
+          },
+          {
+            name: "badge-logomark",
+            ext: "png",
+            alt: "Social Chums circular badge logomark",
+            width: 1600,
+            height: 1600,
+          },
+        ],
+      },
+      {
+        type: "editorial",
+        id: "usage",
+        num: "04",
+        kicker: "04 — LOGO USAGE",
+        theme: "dark",
+        headline: "Built To Stay\n**Consistent.**",
+        lede: [
+          "The guidelines establish consistent logo use across different formats, so the identity stays recognisable wherever it appears.",
+        ],
+        points: [
+          {
+            label: "Proportion & Form",
+            items: [
+              "Maintain the original logo proportions.",
+              "Never stretch, compress, or distort the mark.",
+            ],
+          },
+          {
+            label: "Clear Space & Legibility",
+            items: [
+              "Preserve sufficient clear space around the logo.",
+              "Keep the logo legible at every size.",
+            ],
+          },
+          {
+            label: "Contrast & Minimum Size",
+            items: [
+              "Do not use the full-yellow logo on a white background, as the contrast is insufficient.",
+              "The digital logo should not be displayed below the specified minimum height of 110 px.",
+            ],
+          },
+        ],
+        visuals: [
+          {
+            name: "logo-sizing",
+            ext: "png",
+            alt: "Social Chums logo sizing and clear-space guidance",
+            width: 1600,
+            height: 900,
+          },
+          {
+            name: "dont-use",
+            ext: "png",
+            alt: "Social Chums logo misuse examples",
+            width: 1600,
+            height: 900,
+          },
+        ],
+      },
+      {
+        type: "editorial",
+        id: "colour",
+        num: "05",
+        kicker: "05 — COLOUR PALETTE",
+        headline: "Confident Blue.\n**Energetic Yellow.**",
+        lede: [
+          "The colour palette pairs a confident blue with energetic yellow and clean white. Supporting grey provides a neutral tone for secondary applications.",
+        ],
+        points: [
+          {
+            label: "Miriam Blue",
+            items: ["Primary · #142599"],
+          },
+          {
+            label: "Rainbow Yellow",
+            items: ["Secondary · #FAE10E"],
+          },
+          {
+            label: "Quicksilver",
+            items: ["Tertiary · #A6A6A6"],
+          },
+          {
+            label: "Full White",
+            items: ["Support · #FFFFFF"],
+          },
+        ],
+        footnote:
+          "The blue anchors the identity, yellow introduces energy and emphasis, and white keeps compositions clear and legible.",
+        visual: {
+          name: "brand-colors",
+          ext: "png",
+          alt: "Social Chums colour palette — Miriam Blue, Rainbow Yellow, Quicksilver and Full White",
+          width: 1600,
+          height: 900,
+        },
+      },
+      {
+        type: "editorial",
+        id: "typography",
+        num: "06",
+        kicker: "06 — TYPOGRAPHY",
+        theme: "dark",
+        headline: "Expressive Display,\n**Readable Support.**",
+        lede: [
+          "The typography system combines expressive display type with readable supporting text.",
+          "Together, the typefaces create a consistent voice that feels confident, playful, and easy to read.",
+        ],
+        points: [
+          {
+            label: "Fredoka One",
+            items: ["Headings. Fredoka One gives headlines a bold, friendly character."],
+          },
+          {
+            label: "Poppins Regular",
+            items: [
+              "Body text. Poppins Regular supports clear communication across longer copy and everyday brand applications.",
+            ],
+          },
+        ],
+        visual: {
+          name: "brand-typography",
+          ext: "png",
+          alt: "Social Chums typography system — Fredoka One headings and Poppins Regular body text",
+          width: 1600,
+          height: 900,
+        },
+      },
+      {
+        type: "editorial",
+        id: "applications",
+        num: "07",
+        kicker: "07 — BRAND APPLICATIONS",
+        headline: "A System That Works\n**Beyond The Logo.**",
+        lede: [
+          "The identity was considered across a range of brand touchpoints to demonstrate how the system works beyond the logo.",
+          "The brand guidelines showcase applications including:",
+        ],
+        points: [
+          {
+            label: "Building Signage",
+            items: ["A large-scale logo placement on a blue architectural surface."],
+          },
+          {
+            label: "Business Cards",
+            items: ["Branded stationery using the blue and white identity."],
+          },
+          {
+            label: "Apparel",
+            items: ["Branded hoodie and merchandise applications."],
+          },
+          {
+            label: "Stationery",
+            items: [
+              "Printed brand collateral that carries the identity across physical materials.",
+            ],
+          },
+        ],
+        footnote:
+          "These applications show how the logo, colour palette, and typography work together as a recognisable system.",
+        visuals: [
+          {
+            name: "business-card-mockup",
+            alt: "Social Chums business card mockup",
+            width: 1600,
+            height: 900,
+          },
+          {
+            name: "merchandise-mockup",
+            alt: "Social Chums branded hoodie and merchandise mockup",
+            width: 1600,
+            height: 900,
+          },
+          {
+            name: "documentation-mockup",
+            alt: "Social Chums brand guidelines and stationery mockup",
+            width: 1600,
+            height: 900,
+          },
+          {
+            name: "signage-mockup",
+            alt: "Social Chums building signage application",
+            width: 1600,
+            height: 900,
+          },
+        ],
+      },
+      {
+        type: "editorial",
+        id: "system",
+        num: "08",
+        kicker: "08 — THE IDENTITY SYSTEM",
+        theme: "dark",
+        headline: "One Cohesive\n**Visual Language.**",
+        lede: [
+          "Rather than treating the logo as an isolated asset, the identity brings several elements together.",
+        ],
+        tags: [
+          "A distinctive, adaptable wordmark",
+          "A clear primary and secondary colour system",
+          "A defined heading and body typeface pairing",
+          "Approved logo variations and usage guidance",
+          "Consistent visual applications across digital and physical touchpoints",
+        ],
+        footnote:
+          "The brand guidelines document these elements so the identity can be applied consistently as Social Chums communicates across platforms.",
+      },
+      {
+        type: "editorial",
+        id: "outcome",
+        num: "09",
+        kicker: "09 — PROJECT OUTCOME",
+        headline: "Confident. Playful.\n**Connected.**",
+        lede: [
+          "Skédio created a cohesive brand identity system for Social Chums, supported by practical guidelines for consistent use.",
+          "The result is a visual language that reflects the agency's stated personality — **confident, playful, and connected** — and provides a consistent foundation for its brand communication and applications.",
+        ],
+      },
+      {
+        type: "editorial",
+        id: "credits",
+        num: "10",
+        kicker: "10 — PROJECT CREDITS",
+        theme: "dark",
+        headline: "Project\n**Credits.**",
+        points: [
+          {
+            label: "Brand",
+            items: ["Social Chums"],
+          },
+          {
+            label: "Creative Studio",
+            items: ["Skédio Creative Studio"],
+          },
+          {
+            label: "Project",
+            items: ["Brand Identity Design"],
+          },
+          {
+            label: "Scope",
+            items: [
+              "Logo system · Colour palette · Typography · Brand usage guidelines · Brand applications",
+            ],
+          },
+        ],
+        footnote:
+          "Brand colours, typefaces, logo variations, usage rules, and pictured applications are documented in the Social Chums Brand Identity Guidelines.",
+      },
+      {
+        type: "ending",
+        word: "SOCIAL CHUMS",
+        tag: [{ text: "Where Brands " }, { text: "Meet People.", accent: true }],
+        visual: {
+          name: "signage-mockup",
+          alt: "Social Chums final brand statement — building signage",
+          width: 1600,
+          height: 900,
+        },
+        foot: "End of case study — Skédio",
+      },
+    ],
+  },
 ];
 
 export function getCaseStudy(slug: string): CaseStudyDocument | undefined {

@@ -18,6 +18,7 @@
 - [Tiffinly — Multi-role Food Subscription Platform](https://www.skediodesign.in/projects/tiffinly): Three unified mobile experiences connecting customers, tiffin providers, and delivery partners through a single ecosystem.
 - [EDIOS — Video Production Studio Identity](https://www.skediodesign.in/projects/edios): Brand identity and art direction for a video production studio.
 - [Postfolio — A Visual Collection](https://www.skediodesign.in/projects/postfolio): An image-led collection of creative work presented as a full-width visual gallery.
+- [Social Chums — Brand Identity Design](https://www.skediodesign.in/projects/social-chums-brand-identity): A bold, playful brand identity for a social media and digital marketing agency, with a logo system, colour palette, typography, and practical brand guidelines.
 
 ## Insights & Thought Leadership
 - [Insights Overview](https://www.skediodesign.in/insights): The full insights index on brand, UX, and technology.

@@ -30,7 +30,7 @@ const filterDotColors: Record<WorkFilter, string> = {
   Development: "bg-[#2563eb]",
 };
 
-const allFilterWork = selectedWork.filter((project) => project.slug !== "tiffinly");
+const allFilterWork = selectedWork;
 
 const workForFilter = (value: WorkFilter) =>
   value === "all" ? allFilterWork : selectedWork.filter((project) => project.category === value);
@@ -57,6 +57,7 @@ const coverDims: Record<string, { width: number; height: number }> = {
   "/tiffinly/1.jpg": { width: 800, height: 534 },
   "/ZedHealth/1.jpg": { width: 800, height: 626 },
   "/Postfolio/coverimage.jpeg": { width: 1024, height: 768 },
+  "/SocialChums/signage-mockup.jpg": { width: 800, height: 450 },
 };
 
 const MORPH_MS = 480;
@@ -359,7 +360,7 @@ export function SelectedWork() {
             registerRef={registerRef}
           />
         ) : (
-          <div className="grid grid-cols-2 gap-4 sm:gap-5 md:auto-rows-[15rem] md:grid-flow-dense lg:grid-cols-4 lg:auto-rows-[17rem]">
+          <div className="grid grid-flow-dense grid-cols-2 gap-4 sm:gap-5 md:auto-rows-[15rem] lg:grid-cols-4 lg:auto-rows-[17rem]">
             {visible.map((project, index) => (
               <ProjectCard
                 key={project.slug}

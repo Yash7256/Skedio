@@ -70,6 +70,13 @@ const responsiveByImage: Record<string, ResponsiveCandidates> = {
     webpSrcSet:
       "/ZedHealth/1-480.webp 480w, /ZedHealth/1-800.webp 800w, /ZedHealth/1-1200.webp 1200w",
   },
+  "/SocialChums/signage-mockup.jpg": {
+    src: "/SocialChums/signage-mockup-800.jpg",
+    srcSet:
+      "/SocialChums/signage-mockup-480.jpg 480w, /SocialChums/signage-mockup-800.jpg 800w, /SocialChums/signage-mockup-1200.jpg 1200w",
+    webpSrcSet:
+      "/SocialChums/signage-mockup-480.webp 480w, /SocialChums/signage-mockup-800.webp 800w, /SocialChums/signage-mockup-1200.webp 1200w",
+  },
   // Team portraits: 1023-1600px originals (up to 724KB) for a 260px card.
   // src points at the 2x candidate so browsers without srcset still avoid the
   // multi-hundred-KB original.

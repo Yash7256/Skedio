@@ -198,6 +198,34 @@ export const projects: ProjectSummary[] = [
     size: "wide",
     published: true,
   },
+  {
+    slug: "social-chums-brand-identity",
+    name: "Social Chums",
+    line: "Where Brands Meet People",
+    tag: "Branding, Visual Identity, Brand Guidelines",
+    cover: "/SocialChums/signage-mockup.jpg",
+    metaTitle: "Social Chums — Brand Identity Design | Skédio",
+    metaDescription:
+      "Explore how Skédio developed Social Chums' bold and playful brand identity, including its logo system, colour palette, typography, and brand applications.",
+    ogImage: "/SocialChums/signage-mockup.jpg",
+    ogImageWidth: 1600,
+    ogImageHeight: 900,
+    themeColor: "#142599",
+    year: "2026",
+    platform: "Brand Identity System",
+    discipline: "Branding & Visual Identity",
+    scope: "Logo System, Colour Palette, Typography, Brand Guidelines, Brand Applications",
+    publishedDate: "2026-12-05",
+    client: "Social Chums",
+    summary:
+      "A bold, playful identity for a social media and digital marketing agency, built around a distinctive wordmark, confident blue, energetic yellow, and practical brand guidelines.",
+    services: ["Brand Identity", "Visual Identity", "Brand Guidelines"],
+    serviceSlugs: ["brand-identity"],
+    category: "Branding",
+    tagColor: "orange",
+    size: "wide",
+    published: true,
+  },
 ];
 
 /* Bento grid shape used by the SelectedWork section — derived from projects. */
@@ -214,12 +242,20 @@ export interface SelectedWorkItem {
 
 /*
  * Homepage grid order. On mobile the bento is a 2-column grid where the hero
- * and wide cells span both columns, so the two single cells (EDIOS, ZedHealth)
- * must be adjacent in the rendered list to share a row between the full-width
- * cards. Ordering lives here, not in `projects`, because the /projects hub and
- * the services page keep the data-file order for their own listings.
+ * and wide cells span both columns, so the single cells must be adjacent in
+ * the rendered list to share a row between the full-width cards; the grid uses
+ * dense packing to close any leftover gap. Ordering lives here, not in
+ * `projects`, because the /projects hub and the services page keep the
+ * data-file order for their own listings.
  */
-const homepageOrder = ["haocabs", "edios", "zedhealth", "tiffinly", "postfolio"];
+const homepageOrder = [
+  "haocabs",
+  "social-chums-brand-identity",
+  "zedhealth",
+  "tiffinly",
+  "postfolio",
+  "edios",
+];
 
 const homepageRank = (project: ProjectSummary) => {
   const rank = homepageOrder.indexOf(project.slug);

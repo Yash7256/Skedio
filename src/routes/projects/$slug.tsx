@@ -170,6 +170,12 @@ const MANAGED_VARIANTS: Record<
     sizes: "(max-width: 768px) calc(100vw - 32px), 1420px",
     fullW: 1600,
   },
+  "/SocialChums/signage-mockup": {
+    widths: [480, 800, 1200],
+    formats: ["webp", "jpg"],
+    sizes: "(max-width: 768px) calc(100vw - 32px), 1420px",
+    fullW: 1600,
+  },
 };
 
 function CsImage({
